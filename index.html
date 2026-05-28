@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pausas Activas — Bienestar Laboral</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="pulse-dot"></span>
+      Pausas Activas
+    </div>
+    <ul class="nav-links">
+      <li><a href="#problema">Problema</a></li>
+      <li><a href="#evidencia">Evidencia</a></li>
+      <li><a href="#ejercicios">Ejercicios</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+      <li><a href="#datos">Datos</a></li>
+      <li><a href="#simulador">Simulador</a></li>
+      <li><a href="#conclusiones">Conclusiones</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Proyecto de enfoque Investigativo-Sustentable 2026</div>
+      <h1>
+        Pausas Activas:<br>
+        <em>La solución que tu empresa necesita</em>
+      </h1>
+      <p class="hero-sub">
+        Un estudio aplicado en Sangolquí-Ecuador demuestra cómo interrupciones programadas de 5–10 minutos
+        reducen el estrés hasta un <strong>30 %</strong> e incrementan la productividad en un <strong>20 %</strong>,
+        replicable para cualquier tipo de empresa o emprendimiento.
+      </p>
+      <div class="hero-cta">
+        <a href="#ejercicios" class="btn-primary">Ver ejercicios →</a>
+        <a href="#simulador" class="btn-ghost">Probar simulador</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <span class="stat-num">75%</span>
+          <span class="stat-label">Aumento de casos de estrés laboral en Ecuador (2023–2025)</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">8/10</span>
+          <span class="stat-label">Ecuatorianos afectados por el Síndrome de Burnout</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">25%</span>
+          <span class="stat-label">Mejora en atención al interrumpir cada 90 min (OMS)</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="body-diagram">
+        <svg viewBox="0 0 220 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Cuerpo humano estilizado -->
+          <circle cx="110" cy="55" r="38" fill="#e8f4fd" stroke="#3b82f6" stroke-width="2"/>
+          <rect x="75" y="95" width="70" height="110" rx="18" fill="#e8f4fd" stroke="#3b82f6" stroke-width="2"/>
+          <rect x="28" y="100" width="42" height="90" rx="14" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+          <rect x="150" y="100" width="42" height="90" rx="14" fill="#dbeafe" stroke="#60a5fa" stroke-width="1.5"/>
+          <rect x="78" y="207" width="28" height="110" rx="14" fill="#e8f4fd" stroke="#3b82f6" stroke-width="2"/>
+          <rect x="114" y="207" width="28" height="110" rx="14" fill="#e8f4fd" stroke="#3b82f6" stroke-width="2"/>
+          <!-- Puntos de estrés -->
+          <circle cx="110" cy="55" r="8" fill="#ef4444" opacity="0.8" class="stress-point"/>
+          <circle cx="110" cy="115" r="7" fill="#f97316" opacity="0.8" class="stress-point"/>
+          <circle cx="110" cy="155" r="6" fill="#f97316" opacity="0.6" class="stress-point"/>
+          <circle cx="80" cy="250" r="6" fill="#eab308" opacity="0.7" class="stress-point"/>
+          <circle cx="140" cy="250" r="6" fill="#eab308" opacity="0.7" class="stress-point"/>
+          <!-- Etiquetas -->
+          <text x="160" y="60" fill="#1e40af" font-size="9" font-family="DM Sans">Tensión</text>
+          <text x="160" y="75" fill="#1e40af" font-size="9" font-family="DM Sans">mental</text>
+          <line x1="150" y1="58" x2="118" y2="57" stroke="#93c5fd" stroke-width="1"/>
+          <text x="10" y="120" fill="#1e40af" font-size="9" font-family="DM Sans">Hombros</text>
+          <line x1="50" y1="118" x2="68" y2="115" stroke="#93c5fd" stroke-width="1"/>
+          <text x="155" y="160" fill="#1e40af" font-size="9" font-family="DM Sans">Espalda</text>
+          <line x1="153" y1="158" x2="118" y2="155" stroke="#93c5fd" stroke-width="1"/>
+          <text x="148" y="255" fill="#1e40af" font-size="9" font-family="DM Sans">Piernas</text>
+          <line x1="147" y1="252" x2="138" y2="250" stroke="#93c5fd" stroke-width="1"/>
+        </svg>
+        <div class="diagram-caption">Zonas de mayor tensión laboral</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROBLEMA -->
+  <section id="problema" class="section section-light">
+    <div class="container">
+      <div class="section-label">El Problema</div>
+      <h2>El estrés laboral: <em>una crisis silenciosa</em></h2>
+      <div class="two-col">
+        <div>
+          <p>En el contexto latinoamericano, la mayoría de los trabajos exigen jornadas de 8 a 12 horas diarias bajo alta presión por cumplir metas, aplicando el sedentarismo que afecta a gran parte de los trabajadores.</p>
+          <p>El Ministerio de Trabajo Ecuatoriano reportó un incremento del <strong>75 % en casos de estrés laboral</strong> durante el período 2023–2025. Esta realidad no distingue sectores: oficinas, fábricas, emprendimientos escolares o puestos de comida enfrentan el mismo problema.</p>
+          <p>Cuando el cuerpo solo empieza a fallar —dolor lumbar, fatiga crónica, depresión— ya es tarde. La buena noticia: existe una solución de <strong>cero costo</strong> que cualquier empresa puede implementar hoy.</p>
+        </div>
+        <div class="problem-cards">
+          <div class="problem-card red">
+            <div class="p-icon">😓</div>
+            <h4>Fatiga crónica</h4>
+            <p>La rutina repetitiva sin pausas genera agotamiento físico y mental acumulativo.</p>
+          </div>
+          <div class="problem-card orange">
+            <div class="p-icon">🏥</div>
+            <h4>Dolor lumbar</h4>
+            <p>El 80 % de los trabajadores presentan dolor lumbar como síntoma prevalente (UISEK).</p>
+          </div>
+          <div class="problem-card yellow">
+            <div class="p-icon">📉</div>
+            <h4>Baja productividad</h4>
+            <p>La monotonía disminuye la iniciativa y el rendimiento laboral de forma progresiva.</p>
+          </div>
+          <div class="problem-card blue">
+            <div class="p-icon">🔥</div>
+            <h4>Burnout</h4>
+            <p>8 de cada 10 ecuatorianos sufren este síndrome derivado de sobrecarga laboral.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ SON -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-label white">¿Qué son?</div>
+      <h2 class="white">Pausas Activas: <em>pequeñas interrupciones, grandes resultados</em></h2>
+      <div class="definition-block">
+        <div class="definition-quote">
+          <blockquote>
+            "Las pausas activas son periodos cortos de movimiento físico de 5 a 10 minutos, realizados durante la jornada laboral, que restauran el flujo sanguíneo, previenen la acumulación de cortisol y permiten salir del sedentarismo continuo."
+          </blockquote>
+          <cite>— Niño Peña & Solano Aguado, 2020</cite>
+        </div>
+        <div class="definition-pills">
+          <div class="d-pill">
+            <span class="pill-num">⏱️</span>
+            <span><strong>5–10 min</strong> por sesión</span>
+          </div>
+          <div class="d-pill">
+            <span class="pill-num">🔁</span>
+            <span><strong>Cada 90–120 min</strong> de trabajo continuo</span>
+          </div>
+          <div class="d-pill">
+            <span class="pill-num">💰</span>
+            <span><strong>Costo cero</strong> para la empresa</span>
+          </div>
+          <div class="d-pill">
+            <span class="pill-num">📋</span>
+            <span><strong>Replicable</strong> en cualquier sector</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EJERCICIOS -->
+  <section id="ejercicios" class="section section-light">
+    <div class="container">
+      <div class="section-label">Guía práctica</div>
+      <h2>Ejercicios <em>demostrativos</em></h2>
+      <p class="section-intro">A continuación encontrarás los ejercicios recomendados organizados por zona del cuerpo, con animaciones demostrativas del movimiento y tiempos sugeridos. Puedes practicarlos en cualquier espacio de trabajo, sin necesidad de internet.</p>
+
+      <div class="exercise-tabs">
+        <button class="tab-btn active" onclick="showTab('cuello')">🧠 Cuello y cabeza</button>
+        <button class="tab-btn" onclick="showTab('hombros')">💪 Hombros y brazos</button>
+        <button class="tab-btn" onclick="showTab('espalda')">🦴 Espalda</button>
+        <button class="tab-btn" onclick="showTab('piernas')">🦵 Piernas y caderas</button>
+        <button class="tab-btn" onclick="showTab('respiracion')">🌬️ Respiración</button>
+      </div>
+
+      <!-- CUELLO -->
+      <div class="tab-content active" id="tab-cuello">
+        <div class="exercises-grid">
+          <div class="exercise-card">
+            <div class="anim-container">
+              <canvas id="cvs-cuello" width="300" height="200" style="border-radius:12px 12px 0 0;display:block;"></canvas>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 2 min</div>
+              <h4>Inclinación lateral de cuello</h4>
+              <p>Inclina la cabeza lentamente de lado a lado. Alivia la tensión cervical acumulada por el trabajo estático frente a pantallas.</p>
+              <div class="ex-steps">
+                <span>1. Inclina al lado derecho, mantén 10 seg</span>
+                <span>2. Inclina al lado izquierdo, mantén 10 seg</span>
+                <span>3. Repite el ciclo 3 veces</span>
+              </div>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <div class="anim-container">
+              <!-- Animación: relajación ocular (ojos abriendo/cerrando) -->
+              <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="ex-svg">
+                <rect width="300" height="200" fill="#f0fdf4" rx="12"/>
+                <!-- Cara -->
+                <circle cx="150" cy="95" r="55" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+                <!-- Ojo izquierdo -->
+                <g>
+                  <ellipse cx="130" cy="90" rx="14" ry="10" fill="white" stroke="#166534" stroke-width="1.5"/>
+                  <ellipse cx="130" cy="90" rx="8" ry="8" fill="#166534">
+                    <animate attributeName="ry" values="8;1;8;8;8;1;8" dur="4s" repeatCount="indefinite"/>
+                  </ellipse>
+                  <circle cx="132" cy="88" r="2.5" fill="white"/>
+                  <!-- Párpado -->
+                  <ellipse cx="130" cy="90" rx="14" ry="0" fill="#bbf7d0" stroke="none">
+                    <animate attributeName="ry" values="0;9;0;0;0;9;0" dur="4s" repeatCount="indefinite"/>
+                  </ellipse>
+                </g>
+                <!-- Ojo derecho -->
+                <g>
+                  <ellipse cx="170" cy="90" rx="14" ry="10" fill="white" stroke="#166534" stroke-width="1.5"/>
+                  <ellipse cx="170" cy="90" rx="8" ry="8" fill="#166534">
+                    <animate attributeName="ry" values="8;1;8;8;8;1;8" dur="4s" repeatCount="indefinite"/>
+                  </ellipse>
+                  <circle cx="172" cy="88" r="2.5" fill="white"/>
+                  <ellipse cx="170" cy="90" rx="14" ry="0" fill="#bbf7d0" stroke="none">
+                    <animate attributeName="ry" values="0;9;0;0;0;9;0" dur="4s" repeatCount="indefinite"/>
+                  </ellipse>
+                </g>
+                <!-- Boca relajada -->
+                <path d="M136 112 Q150 120 164 112" stroke="#166534" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <!-- Líneas de relajación -->
+                <line x1="90" y1="60" x2="100" y2="55" stroke="#86efac" stroke-width="1.5" stroke-dasharray="3,2"/>
+                <line x1="85" y1="75" x2="93" y2="72" stroke="#86efac" stroke-width="1.5" stroke-dasharray="3,2"/>
+                <text x="150" y="185" text-anchor="middle" font-size="11" fill="#16a34a" font-family="DM Sans, sans-serif" font-weight="600">Parpadea · Cierra · Enfoca lejos</text>
+              </svg>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 1 min</div>
+              <h4>Relajación ocular 20-20-20</h4>
+              <p>Aleja la vista de pantallas. Parpadea rápido 20 veces y enfoca un objeto lejano durante 20 segundos.</p>
+              <div class="ex-steps">
+                <span>1. Cierra los ojos 10 seg</span>
+                <span>2. Parpadea rápido 20 veces</span>
+                <span>3. Mira un punto lejano 20 seg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOMBROS -->
+      <div class="tab-content" id="tab-hombros">
+        <div class="exercises-grid">
+          <div class="exercise-card">
+            <div class="anim-container">
+              <canvas id="cvs-hombros" width="300" height="200" style="border-radius:12px 12px 0 0;display:block;"></canvas>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 3 min</div>
+              <h4>Estiramiento de brazos y hombros</h4>
+              <p>Extiende los brazos hacia arriba y a los lados. Libera la tensión acumulada en zonas de trabajo manual o de escritorio.</p>
+              <div class="ex-steps">
+                <span>1. Estira brazos arriba 10 seg</span>
+                <span>2. Cruza brazo al pecho, mantén 10 seg</span>
+                <span>3. Repite 3 veces por brazo</span>
+              </div>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <div class="anim-container">
+              <canvas id="cvs-munecas" width="300" height="200" style="border-radius:12px 12px 0 0;display:block;"></canvas>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 2 min</div>
+              <h4>Rotación de muñecas</h4>
+              <p>Clave para quienes usan teclado, manejan herramientas o trabajan con las manos. Previene el síndrome del túnel carpiano.</p>
+              <div class="ex-steps">
+                <span>1. Extiende los dedos 5 seg</span>
+                <span>2. Gira muñecas 10 veces c/u</span>
+                <span>3. Sacude suavemente las manos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ESPALDA -->
+      <div class="tab-content" id="tab-espalda">
+        <div class="exercises-grid">
+          <div class="exercise-card">
+            <div class="anim-container">
+              <canvas id="cvs-lumbar" width="300" height="200" style="border-radius:12px 12px 0 0;display:block;"></canvas>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 3 min</div>
+              <h4>Estiramiento lumbar</h4>
+              <p>Inclínate hacia adelante suavemente. Esencial para quienes permanecen de pie o sentados por horas. Alivia el 80 % del dolor lumbar.</p>
+              <div class="ex-steps">
+                <span>1. De pie, inclínate al frente 15 seg</span>
+                <span>2. Toca los tobillos si puedes</span>
+                <span>3. Enderézate lentamente, repite 3x</span>
+              </div>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <div class="anim-container">
+              <canvas id="cvs-columna" width="300" height="200" style="border-radius:12px 12px 0 0;display:block;"></canvas>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 2 min</div>
+              <h4>Rotación de columna</h4>
+              <p>Sentado o de pie, gira el tronco de lado a lado. Descomprime las vértebras y activa la musculatura profunda.</p>
+              <div class="ex-steps">
+                <span>1. Manos en los hombros (brazos cruzados)</span>
+                <span>2. Gira tronco derecha 5 veces</span>
+                <span>3. Gira tronco izquierda 5 veces</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PIERNAS -->
+      <div class="tab-content" id="tab-piernas">
+        <div class="exercises-grid">
+          <div class="exercise-card">
+            <div class="anim-container">
+              <!-- Animación: sentadilla (figura bajando y subiendo) -->
+              <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="ex-svg">
+                <rect width="300" height="200" fill="#eff6ff" rx="12"/>
+                <!-- Piso -->
+                <line x1="60" y1="178" x2="240" y2="178" stroke="#93c5fd" stroke-width="2.5"/>
+                <!-- Figura completa que sube/baja -->
+                <g>
+                  <!-- Pierna izq -->
+                  <rect x="125" y="140" width="20" height="35" rx="8" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5">
+                    <animate attributeName="height" values="35;18;35" dur="2.5s" repeatCount="indefinite"/>
+                    <animate attributeName="y" values="140;157;140" dur="2.5s" repeatCount="indefinite"/>
+                  </rect>
+                  <!-- Pierna der -->
+                  <rect x="155" y="140" width="20" height="35" rx="8" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5">
+                    <animate attributeName="height" values="35;18;35" dur="2.5s" repeatCount="indefinite"/>
+                    <animate attributeName="y" values="140;157;140" dur="2.5s" repeatCount="indefinite"/>
+                  </rect>
+                  <!-- Torso (sube y baja) -->
+                  <rect x="122" y="95" width="56" height="52" rx="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5">
+                    <animate attributeName="y" values="95;118;95" dur="2.5s" repeatCount="indefinite"/>
+                    <animate attributeName="height" values="52;30;52" dur="2.5s" repeatCount="indefinite"/>
+                  </rect>
+                  <!-- Cabeza -->
+                  <circle cx="150" cy="76" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5">
+                    <animate attributeName="cy" values="76;97;76" dur="2.5s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="143" cy="74" r="2.5" fill="#1e40af">
+                    <animate attributeName="cy" values="74;95;74" dur="2.5s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="157" cy="74" r="2.5" fill="#1e40af">
+                    <animate attributeName="cy" values="74;95;74" dur="2.5s" repeatCount="indefinite"/>
+                  </circle>
+                  <!-- Brazos extendidos al frente -->
+                  <rect x="80" y="105" width="44" height="12" rx="6" fill="#93c5fd" stroke="#2563eb" stroke-width="1">
+                    <animate attributeName="y" values="105;120;105" dur="2.5s" repeatCount="indefinite"/>
+                  </rect>
+                  <rect x="176" y="105" width="44" height="12" rx="6" fill="#93c5fd" stroke="#2563eb" stroke-width="1">
+                    <animate attributeName="y" values="105;120;105" dur="2.5s" repeatCount="indefinite"/>
+                  </rect>
+                </g>
+                <text x="150" y="195" text-anchor="middle" font-size="11" fill="#2563eb" font-family="DM Sans, sans-serif" font-weight="600">Baja lentamente · Espalda recta · 10 rep</text>
+              </svg>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 3 min</div>
+              <h4>Sentadillas suaves</h4>
+              <p>Activa la circulación de las piernas. Perfecto para quienes trabajan de pie o sentados durante largos períodos.</p>
+              <div class="ex-steps">
+                <span>1. Pies separados al ancho de hombros</span>
+                <span>2. Baja lentamente 10 veces</span>
+                <span>3. Mantén la espalda recta siempre</span>
+              </div>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <div class="anim-container">
+              <!-- Animación: elevación de talones (subir en puntas) -->
+              <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="ex-svg">
+                <rect width="300" height="200" fill="#f0fdfa" rx="12"/>
+                <!-- Piso -->
+                <line x1="60" y1="178" x2="240" y2="178" stroke="#5eead4" stroke-width="2.5"/>
+                <!-- Pies/talones animados -->
+                <g>
+                  <!-- Talón izq (se levanta) -->
+                  <ellipse cx="133" cy="176" rx="16" ry="7" fill="#99f6e4" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="cy" values="176;168;176" dur="1.6s" repeatCount="indefinite"/>
+                  </ellipse>
+                  <!-- Talón der -->
+                  <ellipse cx="167" cy="176" rx="16" ry="7" fill="#99f6e4" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="cy" values="176;168;176" dur="1.6s" repeatCount="indefinite"/>
+                  </ellipse>
+                  <!-- Piernas -->
+                  <rect x="123" y="132" width="20" height="44" rx="8" fill="#5eead4" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="height" values="44;52;44" dur="1.6s" repeatCount="indefinite"/>
+                    <animate attributeName="y" values="132;124;132" dur="1.6s" repeatCount="indefinite"/>
+                  </rect>
+                  <rect x="157" y="132" width="20" height="44" rx="8" fill="#5eead4" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="height" values="44;52;44" dur="1.6s" repeatCount="indefinite"/>
+                    <animate attributeName="y" values="132;124;132" dur="1.6s" repeatCount="indefinite"/>
+                  </rect>
+                  <!-- Torso -->
+                  <rect x="122" y="85" width="56" height="52" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="y" values="85;77;85" dur="1.6s" repeatCount="indefinite"/>
+                  </rect>
+                  <!-- Cabeza -->
+                  <circle cx="150" cy="66" r="20" fill="#99f6e4" stroke="#0d9488" stroke-width="1.5">
+                    <animate attributeName="cy" values="66;58;66" dur="1.6s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="143" cy="64" r="2.5" fill="#134e4a">
+                    <animate attributeName="cy" values="64;56;64" dur="1.6s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="157" cy="64" r="2.5" fill="#134e4a">
+                    <animate attributeName="cy" values="64;56;64" dur="1.6s" repeatCount="indefinite"/>
+                  </circle>
+                  <!-- Brazos a los lados -->
+                  <rect x="78" y="95" width="46" height="12" rx="6" fill="#5eead4" stroke="#0d9488" stroke-width="1">
+                    <animate attributeName="y" values="95;87;95" dur="1.6s" repeatCount="indefinite"/>
+                  </rect>
+                  <rect x="176" y="95" width="46" height="12" rx="6" fill="#5eead4" stroke="#0d9488" stroke-width="1">
+                    <animate attributeName="y" values="95;87;95" dur="1.6s" repeatCount="indefinite"/>
+                  </rect>
+                </g>
+                <!-- Flecha hacia arriba -->
+                <path d="M255 155 L255 130" stroke="#0d9488" stroke-width="2" marker-end="url(#arrowT)"/>
+                <text x="150" y="195" text-anchor="middle" font-size="11" fill="#0d9488" font-family="DM Sans, sans-serif" font-weight="600">Sube en puntas de pie · 15 repeticiones</text>
+              </svg>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 2 min</div>
+              <h4>Elevación de talones</h4>
+              <p>De pie, sube y baja sobre los talones. Mejora la circulación venosa y reduce la sensación de piernas pesadas.</p>
+              <div class="ex-steps">
+                <span>1. De pie, manos apoyadas si necesitas</span>
+                <span>2. Sube en puntas de pie 15 veces</span>
+                <span>3. Alterna talón-punta 10 veces</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESPIRACION -->
+      <div class="tab-content" id="tab-respiracion">
+        <div class="exercises-grid">
+          <div class="exercise-card">
+            <div class="anim-container">
+              <!-- Animación: círculo que se expande/contrae (respiración) -->
+              <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="ex-svg">
+                <rect width="300" height="200" fill="#f8faff" rx="12"/>
+                <!-- Ondas de fondo -->
+                <circle cx="150" cy="95" r="70" fill="none" stroke="#c7d2fe" stroke-width="1" opacity="0.5">
+                  <animate attributeName="r" values="70;85;70" dur="5s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.5;0;0.5" dur="5s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="150" cy="95" r="55" fill="none" stroke="#a5b4fc" stroke-width="1.5" opacity="0.5">
+                  <animate attributeName="r" values="55;72;55" dur="5s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.5;0;0.5" dur="5s" repeatCount="indefinite"/>
+                </circle>
+                <!-- Círculo principal de respiración -->
+                <circle cx="150" cy="95" r="38" fill="#6366f1" opacity="0.85">
+                  <animate attributeName="r" values="38;54;38" dur="5s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.85;0.6;0.85" dur="5s" repeatCount="indefinite"/>
+                </circle>
+                <!-- Texto interior que cambia -->
+                <text x="150" y="88" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="DM Sans, sans-serif">INHALA</text>
+                <text x="150" y="106" text-anchor="middle" fill="white" font-size="11" font-family="DM Sans, sans-serif" opacity="1">
+                  <animate attributeName="opacity" values="1;0;0;1" dur="5s" repeatCount="indefinite"/>
+                  4 segundos
+                </text>
+                <text x="150" y="88" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="DM Sans, sans-serif" opacity="0">
+                  <animate attributeName="opacity" values="0;0;1;0" dur="5s" repeatCount="indefinite"/>
+                  EXHALA
+                </text>
+                <!-- Indicador 4-4-6 -->
+                <rect x="55" y="155" width="58" height="24" rx="8" fill="#e0e7ff"/>
+                <text x="84" y="171" text-anchor="middle" fill="#4338ca" font-size="11" font-weight="700" font-family="DM Sans, sans-serif">Inhala 4s</text>
+                <rect x="121" y="155" width="58" height="24" rx="8" fill="#ede9fe"/>
+                <text x="150" y="171" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700" font-family="DM Sans, sans-serif">Mantén 4s</text>
+                <rect x="187" y="155" width="58" height="24" rx="8" fill="#e0e7ff"/>
+                <text x="216" y="171" text-anchor="middle" fill="#4338ca" font-size="11" font-weight="700" font-family="DM Sans, sans-serif">Exhala 6s</text>
+              </svg>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 5 min</div>
+              <h4>Respiración 4-4-6 (anti-estrés)</h4>
+              <p>La técnica más efectiva para reducir el cortisol (hormona del estrés) de forma inmediata. Activa el sistema nervioso parasimpático.</p>
+              <div class="ex-steps">
+                <span>1. Siéntate con la espalda recta</span>
+                <span>2. Inhala por la nariz contando 4 seg</span>
+                <span>3. Mantén el aire 4 seg</span>
+                <span>4. Exhala por la boca contando 6 seg</span>
+                <span>5. Repite 5 ciclos completos</span>
+              </div>
+            </div>
+          </div>
+          <div class="exercise-card">
+            <div class="anim-container">
+              <!-- Animación: figura sentada meditando con ondas de calma -->
+              <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg" class="ex-svg">
+                <rect width="300" height="200" fill="#fdf4ff" rx="12"/>
+                <!-- Ondas de calma -->
+                <circle cx="150" cy="115" r="25" fill="none" stroke="#d8b4fe" stroke-width="1.5">
+                  <animate attributeName="r" values="25;60;25" dur="4s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.8;0;0.8" dur="4s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="150" cy="115" r="25" fill="none" stroke="#c084fc" stroke-width="1">
+                  <animate attributeName="r" values="25;45;25" dur="4s" begin="1s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="0.8;0;0.8" dur="4s" begin="1s" repeatCount="indefinite"/>
+                </circle>
+                <!-- Figura sentada en posición de meditación -->
+                <!-- Piernas cruzadas -->
+                <ellipse cx="150" cy="150" rx="40" ry="16" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+                <!-- Torso -->
+                <rect x="132" y="108" width="36" height="46" rx="10" fill="#e9d5ff" stroke="#9333ea" stroke-width="1.5"/>
+                <!-- Cabeza -->
+                <circle cx="150" cy="90" r="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+                <!-- Ojos cerrados (paz) -->
+                <path d="M143 89 Q146 86 149 89" stroke="#7e22ce" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M151 89 Q154 86 157 89" stroke="#7e22ce" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <!-- Sonrisa sutil -->
+                <path d="M145 96 Q150 100 155 96" stroke="#7e22ce" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <!-- Brazos en posición zen -->
+                <rect x="92" y="128" width="40" height="12" rx="6" fill="#d8b4fe" stroke="#9333ea" stroke-width="1" transform="rotate(-15 112 134)"/>
+                <rect x="168" y="128" width="40" height="12" rx="6" fill="#d8b4fe" stroke="#9333ea" stroke-width="1" transform="rotate(15 188 134)"/>
+                <!-- Estrellitas de calma -->
+                <text x="85" y="70" font-size="14" opacity="0.7">✨
+                  <animate attributeName="opacity" values="0.7;0.2;0.7" dur="3s" repeatCount="indefinite"/>
+                </text>
+                <text x="205" y="65" font-size="12" opacity="0.5">✨
+                  <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
+                </text>
+                <text x="220" y="90" font-size="10" opacity="0.6">✦
+                  <animate attributeName="opacity" values="0.6;0.1;0.6" dur="3.5s" repeatCount="indefinite"/>
+                </text>
+                <text x="150" y="192" text-anchor="middle" font-size="11" fill="#9333ea" font-family="DM Sans, sans-serif" font-weight="600">Enfócate solo en tu respiración · 5 min</text>
+              </svg>
+            </div>
+            <div class="ex-info">
+              <div class="ex-badge">⏱ 5 min</div>
+              <h4>Mini meditación activa</h4>
+              <p>Una pausa mental breve que recarga la concentración. Mejora el rendimiento cognitivo en las siguientes 2 horas de trabajo.</p>
+              <div class="ex-steps">
+                <span>1. Siéntate con la espalda recta</span>
+                <span>2. Cierra los ojos suavemente</span>
+                <span>3. Enfócate solo en tu respiración</span>
+                <span>4. Si tu mente divaga, vuelve al respiro</span>
+                <span>5. Permanece así 5 minutos completos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="schedule-box">
+        <h3>⏰ Horario recomendado de pausas activas</h3>
+        <div class="schedule-grid">
+          <div class="sched-item">
+            <span class="sched-time">8:00 AM</span>
+            <span class="sched-icon">🌅</span>
+            <span class="sched-label">Inicio jornada<br><small>Calentamiento 5 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item highlight">
+            <span class="sched-time">9:30 AM</span>
+            <span class="sched-icon">💪</span>
+            <span class="sched-label">Pausa 1<br><small>Cuello y hombros 5 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item highlight">
+            <span class="sched-time">11:00 AM</span>
+            <span class="sched-icon">🦴</span>
+            <span class="sched-label">Pausa 2<br><small>Espalda y piernas 5 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item">
+            <span class="sched-time">1:00 PM</span>
+            <span class="sched-icon">🍽️</span>
+            <span class="sched-label">Almuerzo<br><small>Descanso 30–45 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item highlight">
+            <span class="sched-time">2:30 PM</span>
+            <span class="sched-icon">🌬️</span>
+            <span class="sched-label">Pausa 3<br><small>Respiración 5 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item highlight">
+            <span class="sched-time">4:00 PM</span>
+            <span class="sched-icon">🧠</span>
+            <span class="sched-label">Pausa 4<br><small>Ejercicio completo 10 min</small></span>
+          </div>
+          <div class="sched-arrow">→</div>
+          <div class="sched-item">
+            <span class="sched-time">5:00 PM</span>
+            <span class="sched-icon">🏁</span>
+            <span class="sched-label">Cierre jornada<br><small>Estiramiento final 5 min</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="section section-gradient">
+    <div class="container">
+      <div class="section-label white">Impacto comprobado</div>
+      <h2 class="white">Beneficios <em>para todos</em></h2>
+      <div class="benefits-layout">
+        <div class="benefit-column">
+          <h3 class="col-title">👤 Para el trabajador</h3>
+          <div class="benefit-item">
+            <div class="b-icon">🏃</div>
+            <div>
+              <strong>Reducción del dolor lumbar</strong>
+              <p>80 % de los trabajadores sienten alivio con pausas regulares de estiramientos.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">🧠</div>
+            <div>
+              <strong>Mejor concentración</strong>
+              <p>Interrumpir cada 90 min aumenta la atención en un 25 % (OMS, 2021).</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">😊</div>
+            <div>
+              <strong>Bienestar emocional</strong>
+              <p>Las pausas reducen el cortisol y mejoran el estado anímico general del empleado.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">👨‍👩‍👧</div>
+            <div>
+              <strong>Impacto familiar positivo</strong>
+              <p>El trabajador llega a casa con energía para su familia, rompiendo el ciclo de agotamiento.</p>
+            </div>
+          </div>
+        </div>
+        <div class="benefit-divider"></div>
+        <div class="benefit-column">
+          <h3 class="col-title">🏢 Para la empresa</h3>
+          <div class="benefit-item">
+            <div class="b-icon">📈</div>
+            <div>
+              <strong>+20 % de productividad</strong>
+              <p>Empresas como Google, Microsoft y Nike validan este incremento con programas de pausas.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">💊</div>
+            <div>
+              <strong>Menos gastos médicos</strong>
+              <p>Reducción de ausentismo e incapacidades laborales por enfermedades musculoesqueléticas.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">🤝</div>
+            <div>
+              <strong>Mejor clima laboral</strong>
+              <p>Fortalece la cohesión del equipo, motiva colectivamente y reduce el bullying laboral.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="b-icon">🌱</div>
+            <div>
+              <strong>Retención de talento</strong>
+              <p>Los empleados valoran un ambiente que cuida su salud. Reduce la rotación de personal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVIDENCIA / DATOS -->
+  <section id="datos" class="section section-light">
+    <div class="container">
+      <div class="section-label">Investigación aplicada</div>
+      <h2>Evidencia en <em>Ecuador y Sangolquí</em></h2>
+      <p class="section-intro">El estudio analizó empresas ecuatorianas que ya aplican pausas activas, así como el perfil industrial del cantón Rumiñahui, donde se ubica Sangolquí.</p>
+
+      <h3 class="table-title">Empresas ecuatorianas con pausas activas implementadas</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Empresa / Sector</th>
+              <th>Ubicación</th>
+              <th>Desde</th>
+              <th>Impacto reportado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Productoras lácteas (Ministerio del Deporte)</strong></td>
+              <td>Guayaquil</td>
+              <td>2023</td>
+              <td>100+ trabajadores activados; reducción de estrés y mejora anímica</td>
+            </tr>
+            <tr>
+              <td><strong>Setel S.A.</strong> (Telecomunicaciones)</td>
+              <td>Guayaquil</td>
+              <td>2023</td>
+              <td>Mayor energía, mejor estado anímico, prevención de dolores</td>
+            </tr>
+            <tr>
+              <td><strong>EMAC EP</strong> (Agua potable Cuenca)</td>
+              <td>Cuenca</td>
+              <td>2024</td>
+              <td>Mejora de salud y rendimiento en todos los colaboradores</td>
+            </tr>
+            <tr>
+              <td><strong>Grupo Belmonte</strong> (Manufactura)</td>
+              <td>Quito / Guayaquil</td>
+              <td>2024</td>
+              <td>Reducción significativa del estrés laboral (validado por tesis UDLA)</td>
+            </tr>
+            <tr>
+              <td><strong>INSPI</strong> (Salud Pública)</td>
+              <td>Nacional</td>
+              <td>2023</td>
+              <td>Pausas cada 3h; fortalecimiento osteomuscular, menor fatiga</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="table-title" style="margin-top:48px;">Perfil industrial de Sangolquí — Potencial de implementación</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Empresa</th>
+              <th>Sector</th>
+              <th>Empleados</th>
+              <th>Nivel de impacto potencial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ADELCA</strong></td>
+              <td>Siderurgia</td>
+              <td>>200</td>
+              <td><span class="impact-badge high">Alto</span> Turnos calientes requieren recuperación cada 2h</td>
+            </tr>
+            <tr>
+              <td><strong>DANEC S.A.</strong></td>
+              <td>Metal mecánica</td>
+              <td>50–100</td>
+              <td><span class="impact-badge med-high">Medio-Alto</span> Soldadores necesitan estiramientos anti-fatiga</td>
+            </tr>
+            <tr>
+              <td><strong>CRILAMIT S.A.</strong></td>
+              <td>Industria vidriera</td>
+              <td>40–80</td>
+              <td><span class="impact-badge high">Alto</span> Riesgo lumbar por carga, pausas cada 3h ideales</td>
+            </tr>
+            <tr>
+              <td><strong>GEDATECU S.A.</strong></td>
+              <td>Telecom / Logística</td>
+              <td>50+</td>
+              <td><span class="impact-badge med">Medio</span> Administrativos sedentarios se benefician de pausas activas</td>
+            </tr>
+            <tr>
+              <td><strong>CORPOILALO S.A.</strong></td>
+              <td>Comercial</td>
+              <td>30–60</td>
+              <td><span class="impact-badge med">Medio</span> Concentración post-pausa mejora resultados comerciales</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="research-note">
+        <strong>Fuentes:</strong> Google Académico, sitio web oficial del Gobierno del Ecuador, Ministerio del Deporte, UDLA, UPS, UISEK. (Álvarez, M. D. & Benalcázar, J. A. 2026)
+      </div>
+    </div>
+  </section>
+
+  <!-- EVIDENCIA ENCUESTA -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-label white">Resultados de encuesta</div>
+      <h2 class="white">Datos recolectados <em>en la comunidad</em></h2>
+      <p class="section-intro white-sub">Encuesta aplicada a 8 estudiantes emprendedores de la U.E. Mahanaym (Squad's), mediante Google Forms con 8 preguntas cuantitativas sobre estrés, productividad y pausas activas.</p>
+      <div class="survey-stats">
+        <div class="s-stat">
+          <div class="s-bar-wrap">
+            <div class="s-bar" style="--pct:87%">87 %</div>
+          </div>
+          <p>Reconocen el estrés durante la jornada laboral de emprendimiento</p>
+        </div>
+        <div class="s-stat">
+          <div class="s-bar-wrap">
+            <div class="s-bar" style="--pct:100%">100 %</div>
+          </div>
+          <p>Consideran que las pausas activas son importantes o muy importantes</p>
+        </div>
+        <div class="s-stat">
+          <div class="s-bar-wrap">
+            <div class="s-bar" style="--pct:75%">75 %</div>
+          </div>
+          <p>Reportan mejora física y emocional después de realizar la pausa activa</p>
+        </div>
+        <div class="s-stat">
+          <div class="s-bar-wrap">
+            <div class="s-bar" style="--pct:62%">62 %</div>
+          </div>
+          <p>Experimentaron cansancio físico repetido durante la semana de trabajo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIMULADOR -->
+  <section id="simulador" class="section section-light">
+    <div class="container">
+      <div class="section-label">Herramienta interactiva</div>
+      <h2>Simulador de <em>Pausa Activa</em></h2>
+      <p class="section-intro">Presiona el botón para obtener un ejercicio guiado. El temporizador te indicará cuándo comenzar y cuándo terminar.</p>
+
+      <div class="simulator-box">
+        <div class="sim-controls">
+          <div class="sim-category-filter">
+            <span>Filtrar por zona:</span>
+            <button class="filter-btn active" onclick="setFilter('all', this)">Todos</button>
+            <button class="filter-btn" onclick="setFilter('cuello', this)">Cuello</button>
+            <button class="filter-btn" onclick="setFilter('hombros', this)">Hombros</button>
+            <button class="filter-btn" onclick="setFilter('espalda', this)">Espalda</button>
+            <button class="filter-btn" onclick="setFilter('piernas', this)">Piernas</button>
+            <button class="filter-btn" onclick="setFilter('respiracion', this)">Respiración</button>
+          </div>
+          <button class="sim-btn" onclick="generarEjercicio()">
+            <span class="sim-icon">⚡</span> Generar ejercicio
+          </button>
+        </div>
+
+        <div id="sim-resultado" class="sim-result hidden">
+          <div class="sim-header">
+            <span id="sim-cat-badge" class="sim-badge"></span>
+            <h3 id="sim-titulo"></h3>
+          </div>
+          <p id="sim-descripcion"></p>
+          <div class="sim-steps-list" id="sim-steps"></div>
+          <div class="timer-section">
+            <div class="timer-display" id="timer-display">00:00</div>
+            <div class="timer-controls">
+              <button class="timer-btn start" onclick="startTimer()" id="btn-start">▶ Iniciar</button>
+              <button class="timer-btn stop" onclick="stopTimer()" id="btn-stop" style="display:none">⏸ Pausar</button>
+              <button class="timer-btn reset" onclick="resetTimer()">↺ Reiniciar</button>
+            </div>
+            <div class="timer-progress">
+              <div class="timer-bar" id="timer-bar"></div>
+            </div>
+            <p class="timer-hint" id="timer-hint">El temporizador comenzará cuando presiones Iniciar</p>
+          </div>
+        </div>
+
+        <div id="sim-placeholder" class="sim-placeholder">
+          <div class="placeholder-icon">🏃</div>
+          <p>Genera tu primer ejercicio presionando el botón de arriba</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSIONES -->
+  <section id="conclusiones" class="section section-gradient">
+    <div class="container">
+      <div class="section-label white">Conclusiones del estudio</div>
+      <h2 class="white">¿Por qué <em>implementarlas ya</em>?</h2>
+      <div class="conclusions-grid">
+        <div class="conclusion-card">
+          <div class="c-num">01</div>
+          <h4>Solución de costo cero</h4>
+          <p>Las pausas activas no requieren inversión económica. Un supervisor puede guiar los ejercicios en cualquier espacio de trabajo, ahorrando los costos de programas externos de bienestar.</p>
+        </div>
+        <div class="conclusion-card">
+          <div class="c-num">02</div>
+          <h4>Resultados inmediatos y medibles</h4>
+          <p>Reducción del estrés hasta un 30 %, incremento de productividad del 20 % e impacto observable desde la primera semana de implementación.</p>
+        </div>
+        <div class="conclusion-card">
+          <div class="c-num">03</div>
+          <h4>Replicable en cualquier sector</h4>
+          <p>Desde obreros en siderurgia hasta estudiantes emprendedores, pasando por oficinistas y trabajadores de comida rápida: el modelo es universal y adaptable.</p>
+        </div>
+        <div class="conclusion-card">
+          <div class="c-num">04</div>
+          <h4>Sostenibilidad a largo plazo</h4>
+          <p>Las empresas que adoptan pausas activas reportan mayor retención de talento, mejor clima laboral y reducción de gastos médicos a largo plazo (EY Global EHS, 2025).</p>
+        </div>
+      </div>
+
+      <div class="recomendacion-box">
+        <h3>📋 Recomendaciones de implementación</h3>
+        <div class="rec-grid">
+          <div class="rec-item">
+            <span class="rec-num">1</span>
+            <div><strong>Designar un líder de pausas</strong><br>Cada turno debe tener un encargado de guiar los ejercicios y recordar los horarios.</div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">2</span>
+            <div><strong>Establecer 4 pausas diarias</strong><br>Sesiones de 5–10 minutos cada 90–120 minutos de trabajo continuo.</div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">3</span>
+            <div><strong>Usar esta página como guía</strong><br>Los videos demostrativos y el simulador son herramientas de apoyo gratuitas para todo el equipo.</div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">4</span>
+            <div><strong>Medir el impacto</strong><br>Aplicar encuestas mensuales sobre niveles de estrés y productividad para validar los resultados.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="pulse-dot"></span>
+        Pausas Activas — Bienestar Laboral
+      </div>
+      <p>Proyecto de grado · Unidad Educativa Mahanaym · Sangolquí, Ecuador · 2026</p>
+      <p><strong>Autores:</strong> David Álvarez &amp; Josué Benalcázar &nbsp;|&nbsp; <strong>Tutores:</strong> Mateo Haro &amp; Luana Quishpe</p>
+      <p class="footer-sub">Asignatura de Emprendimiento · Tercero de Bachillerato</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
